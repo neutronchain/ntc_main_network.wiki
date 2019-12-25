@@ -37,6 +37,7 @@ Neutroncoin NTC neutron chain node manual
 # ntc.sendTransaction({from: ntc.accounts[0], to: ntc.accounts[1], value: web3.toWei(1)})
 
 10. Exit the console
+
 Exit
 
 11. View log
